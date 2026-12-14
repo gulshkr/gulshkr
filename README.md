@@ -8,10 +8,9 @@
 
 ### ⚡ DevOps Engineer · Cloud Automation · Kubernetes & AI Agent Tooling
 
-[![Availability](https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-10B981?style=for-the-badge&logo=statuspage&logoColor=white)](https://gulshkr.com)
-[![Website](https://img.shields.io/badge/WEBSITE-gulshkr.com-00F2FE?style=for-the-badge&logo=google-chrome&logoColor=black)](https://gulshkr.com)
-[![Resume](https://img.shields.io/badge/RESUME-VIEW_PDF-FF0080?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1IsDC6jeBoOEQIYXEI5V1H7j_b0ls6ecL/view?usp=sharing)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulshkr)
+[![Availability](https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-10B981?style=for-the-badge&logo=statuspage&logoColor=white)](https://gulshkr.github.io/gulshan/)
+[![Website](https://img.shields.io/badge/WEBSITE-PORTFOLIO-00F2FE?style=for-the-badge&logo=google-chrome&logoColor=black)](https://gulshkr.github.io/gulshan/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulshkr/)
 
 <br />
 
@@ -25,7 +24,7 @@
 
 ### 📊 **OPERATIONAL METRICS**
 
-| 👨‍💻 **2+** | 🚀 **99.9%** | ⚡ **50%** | 💰 **20%** |
+| 👨‍💻 **3+** | 🚀 **99.9%** | ⚡ **50%** | 💰 **20%** |
 | :---: | :---: | :---: | :---: |
 | **Years Experience** | **Uptime Maintained** | **CI/CD Runtime Cut** | **Cloud Cost Savings** |
 
@@ -89,9 +88,9 @@
 
 ---
 
-## ✍️ LATEST FROM THE BLOG
+## ✍️ PORTFOLIO & WRITE-UPS
 
-Check out my write-ups on DevOps practices, cloud architecture, and lessons from production at **[gulshkr.com/blog](https://gulshkr.com/blog)**.
+Explore my projects, DevOps notes, and cloud architecture work at **[gulshkr.github.io/gulshan](https://gulshkr.github.io/gulshan/)**.
 
 ---
 
@@ -99,16 +98,16 @@ Check out my write-ups on DevOps practices, cloud architecture, and lessons from
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-NETWORK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulshkr)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-NETWORK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulshkr/)
 [![X / Twitter](https://img.shields.io/badge/TWITTER-@gulshan109-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/gulshan109)
 [![YouTube Tech](https://img.shields.io/badge/YOUTUBE-TECHSTUDYWITHG-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@techstudywithg)
 [![YouTube Layerline](https://img.shields.io/badge/YOUTUBE-@LAYERLINETV-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@LayerlineTV)
 
 <br />
 
-### **Building something [cloud-native or AI-automated?](https://gulshkr.com)**
+### **Building something [cloud-native or AI-automated?](https://gulshkr.github.io/gulshan/)**
 Whether it's infrastructure automation, CI/CD pipelines, or Kubernetes migrations — **let's talk.**
 
-[ ✉️ Email Me ](mailto:gulshansinghbuzz.591@gmail.com) • [ 👤 View Resume ](https://drive.google.com/file/d/1IsDC6jeBoOEQIYXEI5V1H7j_b0ls6ecL/view?usp=sharing)
+[ ✉️ Email Me ](mailto:gulshansinghbuzz.591@gmail.com) • [ 🌐 Portfolio ](https://gulshkr.github.io/gulshan/)
 
 </div>
